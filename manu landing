@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Manuell Perkolaj - Consulente Immobiliare Milano</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f4f4f9; color: #333; margin: 0; padding: 20px;">
+
+    <div style="max-width: 500px; margin: 0 auto; background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center;">
+        
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=500&q=80" alt="Consulenza Immobiliare Milano" style="border-radius: 8px; width: 100%; height: 200px; object-fit: cover; margin-bottom: 20px;">
+        
+        <h1 style="color: #1a365d; margin-bottom: 5px;">Manuell Perkolaj</h1>
+        <p style="color: #718096; font-weight: bold; margin-top: 0;">Consulente Immobiliare a Milano</p>
+        
+        <p style="line-height: 1.6; font-size: 15px; color: #4a5568;">
+            Aiuto proprietari e acquirenti a realizzare i loro progetti immobiliari a Milano e provincia, offrendo una consulenza strategica, trasparente e orientata al massimo risultato.
+        </p>
+
+        <hr style="border: 0; border-top: 1px solid #e2e8f0; margin: 20px 0;">
+
+        <h3 style="color: #2d3748; font-size: 16px;">Contatti Rapidi</h3>
+        
+        <p>
+            <a href="tel:+393513912308" style="display: block; background-color: #1a365d; color: white; padding: 12px; text-decoration: none; border-radius: 6px; font-weight: bold;">
+                📞 Chiama: +39 351 391 2308
+            </a>
+        </p>
+
+        <p>
+            <a href="mailto:manuellperkolaj@pec.it" style="display: block; background-color: #2b6cb0; color: white; padding: 12px; text-decoration: none; border-radius: 6px; font-weight: bold;">
+                ✉️ Invia una PEC
+            </a>
+        </p>
+    </div>
+
+    <div style="max-width: 500px; margin: 20px auto 0 auto; text-align: center; font-size: 12px; color: #718096; line-height: 1.8;">
+        <p>
+            <strong>PERKOLAJ MANUELL</strong> - Impresa Individuale<br>
+            Sede: Via Tommaso Campanella 30, 20092 Cinisello Balsamo (MI)<br>
+            Codice Fiscale / Reg. Imprese: PRKMLL91M23Z160A | P.IVA: 01436920324<br>
+            Numero REA: MI - 2776192 | Domicilio digitale/PEC: manuellperkolaj@pec.it
+        </p>
+    </div>
+
+</body>
+</html>
